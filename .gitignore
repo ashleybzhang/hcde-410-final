@@ -1,1 +1,12 @@
 reviews.csv
+
+# Raw Inside Airbnb datasets
+listings.csv
+listings.csv.gz
+reviews.csv.gz
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
