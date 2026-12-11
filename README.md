@@ -17,7 +17,7 @@ Two datasets from the September 20, 2026, Seattle collection were used:
 - `listings.csv` — Detailed listing information, including overall and category-specific ratings.
 - `reviews.csv` — Written guest reviews, review dates, and associated listing IDs.
 
-**Data download date:** [Insert actual download date]
+**Data download date:** 12/8/2026
 
 The datasets are available under the [Creative Commons Attribution 4.0 International (CC BY 4.0) license](https://creativecommons.org/licenses/by/4.0/).
 
@@ -54,6 +54,4 @@ The original project code is available under the [MIT License](LICENSE). The sou
 
 ## AI Use
 
-OpenAI's ChatGPT was used to assist with code development, debugging, methodology refinement, interpretation of results, research organization, and writing refinement. AI-generated suggestions were reviewed and adapted throughout the research process.
-
-Further details are provided in the AI Use Disclosure section of the research notebook.
+OpenAI's ChatGPT was used to assist with data cleaning, code development, and debugging. Further details are provided in the AI Use Disclosure section of the research notebook.
